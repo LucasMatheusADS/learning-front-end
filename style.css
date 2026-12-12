@@ -9,7 +9,7 @@ body {
 }
 
 img {
-  width: 200px;
+  width: 240px;
 }
 
 strong {
@@ -23,4 +23,12 @@ a {
 
 .sobre-mim {
   font-size: 18px;
+}
+
+.cartao {
+  width: 300px;
+  padding: 25px;
+  border: 2px solid #38bdf8;
+  margin: 110px;
+  background: #1e293b;
 }
