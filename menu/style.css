@@ -1,0 +1,17 @@
+body {
+  background: #9ca3af;
+
+}
+
+
+
+.botao a {
+  text-decoration: none;
+  background: #374151;
+  border: #111827 solid 5px;
+  color: #ffffff;
+  padding: 25px;
+  margin: 50px;
+  display: inline-block; 
+  width: 120px; /*  O WIDTH(e so a largura do conteudo) So funciona com inline-block, ele deixa todas as caixas do mesmo tamanho nao importa o tamanho do conteudo*/
+  }
